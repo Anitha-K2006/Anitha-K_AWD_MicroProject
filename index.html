@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tamil Music Player 🎧</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2>🎵 Tamil Beats</h2>
+
+    <ul class="menu">
+      <li onclick="showAllSongs()">🏠 Home</li>
+
+      <li>
+        🔍 Search
+        <input type="text" id="search" placeholder="Search songs...">
+      </li>
+
+      <li onclick="shuffle()">🔀 Shuffle</li>
+
+    </ul>
+  </aside>
+
+  <!-- Main -->
+  <main>
+    <h1>🎧 Playlists</h1>
+    <div id="playlists" class="grid"></div>
+
+    <h1>🎶 Songs</h1>
+    <div id="songs" class="grid"></div>
+  </main>
+
+  <!-- Player -->
+  <div class="player">
+    <button onclick="prevSong()">⏮️</button>
+    <span id="nowPlaying">No song playing</span>
+    <button onclick="nextSong()">⏭️</button>
+  </div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
